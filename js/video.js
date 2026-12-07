@@ -9,23 +9,17 @@ window.addEventListener("load", function() {
 	
 	video.loop = false;
 	
-	document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
-});
 document.querySelector("#play").addEventListener("click", function() {
 	video.play();
-	document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
-});
+	document.querySelector("#volume").innerHTML = video.volume * 100 + "%";});
 document.querySelector("#pause").addEventListener("click", function() {
-	video.pause();
-});
+	video.pause();});
 document.querySelector("#slower").addEventListener("click", function() {
 	video.playbackRate = video.playbackRate * 0.9;
-	console.log("Speed: " + video.playbackRate);
-});
+	console.log("Speed: " + video.playbackRate);});
 document.querySelector("#faster").addEventListener("click", function() {
 	video.playbackRate = video.playbackRate / 0.9;
-	console.log("Speed: " + video.playbackRate);
-});
+	console.log("Speed: " + video.playbackRate);});
 document.querySelector("#skip").addEventListener("click", function() {
 	if (video.currentTime + 10 > video.duration) {
 		video.currentTime = 0;
