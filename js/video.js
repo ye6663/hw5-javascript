@@ -7,7 +7,8 @@ window.addEventListener("load", function() {
 	
 	video.autoplay = false;
 	
-	video.loop = false;
+	video.loop = false;});
+
 	
 document.querySelector("#play").addEventListener("click", function() {
 	video.play();
